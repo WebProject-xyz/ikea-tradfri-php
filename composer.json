@@ -22,7 +22,7 @@
     "symfony/process": "^8.1.7",
     "symfony/property-access": "^8.1.4",
     "symfony/property-info": "^8.1.7",
-    "symfony/serializer": "^8.1.7",
+    "symfony/serializer": "^8.1.11",
     "symfony/service-contracts": "^3.7.3",
     "symfony/validator": "^8.1.7",
     "webmozart/assert": "^2.4.1"
