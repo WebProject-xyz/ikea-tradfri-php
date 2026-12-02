@@ -24,7 +24,7 @@
     "symfony/property-info": "^8.1.7",
     "symfony/serializer": "^8.1.7",
     "symfony/service-contracts": "^3.7.3",
-    "symfony/validator": "^8.1.7",
+    "symfony/validator": "^8.1.11",
     "webmozart/assert": "^2.4.1"
   },
   "require-dev": {
